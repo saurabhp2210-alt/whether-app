@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #2193b0, #6dd5ed);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.search {
+    display: flex;
+    gap: 5px;
+}
+
+input {
+    width: 70%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    background: #2193b0;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.weather {
+    margin-top: 30px;
+}
+
+.weather h1 {
+    font-size: 45px;
+    margin: 15px;
+}
+
+.details {
+    margin-top: 25px;
+    line-height: 2;
+}
